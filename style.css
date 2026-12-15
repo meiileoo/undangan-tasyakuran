@@ -571,3 +571,18 @@ footer::after {
     }
 
 }
+
+.grand-opening {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #b08b50;
+    margin-top: 12px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.grand-opening strong {
+    font-size: 16px;
+    letter-spacing: 3px;
+    color: #8b6b3f;
+}
