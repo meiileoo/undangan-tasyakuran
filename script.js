@@ -15,7 +15,7 @@ const undangan = {
 
     lokasi: "Kediaman Keluarga",
 
-    alamat: "Jalan Tilung 5, Kecamatan Jekan Raya, Kota Palangka Raya, Kalimantan Tengah",
+    alamat: "Jalan Temanggung Tilung V, Kecamatan Jekan Raya, Kota Palangka Raya, Kalimantan Tengah",
 
     whatsapp: "6281352989444"
 };
