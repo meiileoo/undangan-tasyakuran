@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Syukuran</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section class="cover" id="cover">
+        <div class="cover-flower flower-one">✿</div>
+        <div class="cover-flower flower-two">❀</div>
+
+        <div class="cover-content">
+            <p class="small-title">UNDANGAN</p>
+            <h1>Syukuran</h1>
+            <div class="gold-line"></div>
+            <p class="cover-subtitle">
+                Dengan penuh rasa syukur,<br>
+                kami mengundang Bapak/Ibu/Saudara/i
+            </p>
+
+            <p class="guest-name" id="guestName">Tamu Undangan</p>
+
+            <button class="open-button" onclick="openInvitation()">
+                ✿ Buka Undangan
+            </button>
+        </div>
+    </section>
+
+    <!-- ISI UNDANGAN -->
+    <main id="invitation" class="invitation hidden">
+
+        <header class="hero">
+            <div class="flower-decoration">❀ ✿ ❀</div>
+            <p class="small-title">UNDANGAN TASYAKURAN</p>
+            <h1>Dengan Penuh<br><em>Rasa Syukur</em></h1>
+            <div class="gold-line"></div>
+            <p class="hero-text">
+                Merupakan suatu kebahagiaan bagi kami
+                apabila Bapak/Ibu/Saudara/i berkenan
+                hadir dalam acara syukuran kami.
+            </p>
+            <div class="flower-decoration bottom-flower">✿ ❀ ✿</div>
+        </header>
+
+        <!-- UCAPAN -->
+        <section class="section">
+            <p class="section-label">SALAM HANGAT</p>
+            <h2>Assalamu'alaikum<br>Warahmatullahi Wabarakatuh</h2>
+
+            <p class="description">
+                Ungkapan Rasa Syukur
+Dengan memanjatkan puji dan syukur ke hadirat
+                Tuhan Yang Maha Esa, kami bermaksud
+                mengundang Bapak/Ibu/Saudara/i untuk hadir
+                dalam acara syukuran yang akan kami
+                selenggarakan.
+
+            </p>
+        </section>
+
+        <!-- NAMA PENYELENGGARA -->
+        <section class="family-card">
+            <span class="card-flower">❀</span>
+            <p class="section-label">KELUARGA BESAR</p>
+            <h2 id="familyName">Keluarga Besar Bapa Ello&Ibu Ello</h2>
+            <p>Dengan segala kerendahan hati mengundang Anda.</p>
+        </section>
+
+        <!-- DETAIL ACARA -->
+        <section class="section event-section">
+            <p class="section-label">CATATAN ACARA</p>
+            <h2>Waktu & Tempat</h2>
+
+            <div class="event-card">
+                <div class="event-icon">✿</div>
+                <p class="event-label">HARI DAN TANGGAL</p>
+                <h3 id="eventDate">Sabtu, 1 Januari 2027</h3>
+            </div>
+
+            <div class="event-card">
+                <div class="event-icon">◷</div>
+                <p class="event-label">WAKTU</p>
+                <h3 id="eventTime">10.00 WIB - Selesai</h3>
+            </div>
+
+            <div class="event-card">
+                <div class="event-icon">⌖</div>
+                <p class="event-label">LOKASI ACARA</p>
+                <h3 id="eventLocation">Kediaman Keluarga</h3>
+                <p id="eventAddress">Alamat tempat acara ditulis di sini.</p>
+                <a id="mapLink" href="https://maps.google.com" target="_blank" class="map-button">
+                    Lihat Google Maps ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section class="countdown-section">
+            <p class="section-label">MENUJU HARI ACARA</p>
+            <h2>Menghitung Hari</h2>
+
+            <div class="countdown">
+                <div><strong id="days">00</strong><span>Hari</span></div>
+                <div><strong id="hours">00</strong><span>Jam</span></div>
+                <div><strong id="minutes">00</strong><span>Menit</span></div>
+                <div><strong id="seconds">00</strong><span>Detik</span></div>
+            </div>
+        </section>
+
+        <!-- KONFIRMASI -->
+        <section class="section">
+            <div class="flower-decoration">❀</div>
+            <h2>Kehadiran Anda<br>Sangat Berarti</h2>
+            <p class="description">
+                Merupakan suatu kehormatan dan kebahagiaan
+                bagi kami apabila Anda dapat hadir
+                dan memberikan doa restu.
+            </p>
+
+            <a id="waLink" href="#" target="_blank" class="wa-button">
+                Konfirmasi Kehadiran via WhatsApp
+            </a>
+        </section>
+
+        <!-- PENUTUP -->
+        <footer>
+            <div class="flower-decoration">✿ ❀ ✿</div>
+            <h2>Terima Kasih</h2>
+            <p>
+                Atas perhatian, kehadiran, dan doa
+                yang diberikan, kami mengucapkan
+                terima kasih.
+            </p>
+            <p class="footer-greeting">
+                Wassalamu'alaikum Warahmatullahi Wabarakatuh
+            </p>
+            <div class="gold-line"></div>
+            <small>UNDANGAN SYUKURAN • 2027</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
