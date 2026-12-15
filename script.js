@@ -4,7 +4,7 @@
 ========================================= */
 
 const undangan = {
-    keluarga: "Keluarga Besar Bapa Ello",
+    keluarga: "Keluarga Besar Bapa Ello&Mamah Ello Sekeluarga",
 
     hari: "Jumat",
 
